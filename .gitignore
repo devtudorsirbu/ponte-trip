@@ -1,0 +1,7 @@
+secrets.h
+.dev.vars
+.env
+node_modules/
+.wrangler/
+.pio/
+*.zip

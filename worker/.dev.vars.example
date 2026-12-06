@@ -1,0 +1,6 @@
+# Copy to .dev.vars for `npx wrangler dev`. Placeholder coordinates (London: Trafalgar Sq -> Canary Wharf).
+HOME_LAT=51.5080
+HOME_LON=-0.1281
+WORK_LAT=51.5054
+WORK_LON=-0.0235
+DEVICE_TOKEN=change-me

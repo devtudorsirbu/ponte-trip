@@ -1,0 +1,17 @@
+name = "sticks3-commute"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+# Keep variables edited in the Cloudflare dashboard when deploying from here.
+keep_vars = true
+
+# Firmware for over-the-air updates: firmware/merge_bin.py puts each build in public/firmware/,
+# served as /firmware/manifest.json and /firmware/StickS3-Commute.bin.
+[assets]
+directory = "./public"
+
+# Labels shown on the Stick. Coordinates are secrets, set with:
+#   npx wrangler secret put HOME_LAT   (and HOME_LON, WORK_LAT, WORK_LON, DEVICE_TOKEN)
+[vars]
+HOME_LABEL = "Home"
+WORK_LABEL = "Work"
+# OSRM_URL = "https://router.project-osrm.org"   # override to use your own OSRM server
