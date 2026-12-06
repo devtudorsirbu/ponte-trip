@@ -4,7 +4,7 @@ Live drive time between any two places, shown over a pixel-art scene of Lisbon's
 **Ponte 25 de Abril**, on an M5Stack StickS3.
 
 <p align="center">
-  <img src="preview/scenes/storm-incident.gif" width="480" alt="Storm over the bridge, with an accident warning on the deck">
+  <img src="preview/scenes/hero-dusk-lisbon.gif" width="480" alt="Golden hour over the bridge, heading to Lisbon, no traffic">
 </p>
 
 <table>
@@ -21,9 +21,14 @@ Live drive time between any two places, shown over a pixel-art scene of Lisbon's
 </table>
 
 <details>
-<summary><b>More previews:</b> the four traffic levels, every weather</summary>
+<summary><b>More previews:</b> the four traffic levels, a storm with an accident, every weather</summary>
 
 <br>
+
+When TomTom reports an incident on the bridge, a warning sign flashes on the deck and the bottom line
+takes turns with it:
+
+<img src="preview/scenes/storm-incident.gif" width="480" alt="Storm over the bridge, with an accident warning on the deck">
 
 | No traffic | Light | Medium | Heavy |
 |---|---|---|---|
